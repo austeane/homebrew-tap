@@ -1,33 +1,33 @@
 class BloodMarrow < Formula
   desc "Search your past coding-agent sessions, made for agents to use"
   homepage "https://github.com/austeane/blood-marrow"
-  version "0.1.2"
+  version "0.1.3"
   license "MIT"
 
   bottle do
-    root_url "https://github.com/austeane/blood-marrow/releases/download/v0.1.2"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia: "30af33c8ea5229ab6a8b137f10b7c9346b2ad796db11d921b6ae2dd9a9981911"
-    sha256 cellar: :any_skip_relocation, arm64_linux:   "a47b0f18149db65e3b7e68551a6384be0f43349512baf58a367f060029514672"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:  "123d8974905b117f2e386499d9a4373447d20738c0a16219b674273b738f0a76"
+    root_url "https://github.com/austeane/blood-marrow/releases/download/v0.1.3"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia: "2ad10a6dcc50d077bf471341380d79e3933519769b746302e0fa318c53165797"
+    sha256 cellar: :any_skip_relocation, arm64_linux:   "a52a2beeb112010c6889c5e6f71dba5a3efdaa8b048d9da55726c5f700f5c981"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:  "57748af27fa1057dce14a39b436f769e53038e4df6e5388d346cd07b132387b1"
   end
 
   on_macos do
     depends_on arch: :arm64
     depends_on macos: :sequoia
     on_arm do
-      url "https://github.com/austeane/blood-marrow/releases/download/v0.1.2/marrow-0.1.2-macos-arm64.tar.gz"
-      sha256 "ee613c302110e948f44437493403b8953fa98b4c055bc52f7feaeaabcb5b5e6d"
+      url "https://github.com/austeane/blood-marrow/releases/download/v0.1.3/marrow-0.1.3-macos-arm64.tar.gz"
+      sha256 "1d6dab94fe7d309f08d20577f71e791b24b58626f5865801d4ea30ab174aa68c"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/austeane/blood-marrow/releases/download/v0.1.2/marrow-0.1.2-linux-x86_64.tar.gz"
-      sha256 "3ff2c31aab4315408098caaab1e7c1451b51b053d1300a76785898c1e5e27598"
+      url "https://github.com/austeane/blood-marrow/releases/download/v0.1.3/marrow-0.1.3-linux-x86_64.tar.gz"
+      sha256 "ee04a849739897419d8173eb83c3959821d87400b2d113b1d798645a99efa1ed"
     end
     on_arm do
-      url "https://github.com/austeane/blood-marrow/releases/download/v0.1.2/marrow-0.1.2-linux-arm64.tar.gz"
-      sha256 "61016348999d54a35406af03d99e7c4e1af1cfae43881fa0cc70cc971650db99"
+      url "https://github.com/austeane/blood-marrow/releases/download/v0.1.3/marrow-0.1.3-linux-arm64.tar.gz"
+      sha256 "ab8795ec46384e8c11818f71942e16367a4135815c60b634b05e6d404b7f4269"
     end
   end
 
